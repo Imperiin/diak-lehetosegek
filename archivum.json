@@ -518,5 +518,41 @@
     "elso_latva": "2026-10-22",
     "utoljara_latva": "2026-10-26",
     "statusz": "jovahagyva"
+  },
+  {
+    "cim": "NAGY karácsonyi színező verseny óvodásoknak és kisiskolásoknak",
+    "kategoria": "kreativ_palyazat",
+    "osszefoglalo": "Óvodások és kisiskolások részt vehetnek egy karácsonyi szinezési versenyen.",
+    "evfolyam_min": 1,
+    "evfolyam_max": 3,
+    "hatarido": "2026-11-29",
+    "esemeny_datum": null,
+    "helyszin": null,
+    "koltseg": null,
+    "szervezo": "Gyermekjóléti Alapítvány, Országos Mécs László Irodalmi Társaság",
+    "link": "https://pafi.hu/p/nagy-karacsonyi-szinezo-verseny-ovodasoknak-es-kisiskolasoknak",
+    "id": "99608d1957b6",
+    "forras": "pafi.hu – Gyermek, ifjúság",
+    "elso_latva": "2026-09-22",
+    "utoljara_latva": "2026-09-22",
+    "statusz": "jovahagyva"
+  },
+  {
+    "cim": "Nagy őszi színező pályázat óvodásoknak és kisiskolásoknak",
+    "kategoria": "kreativ_palyazat",
+    "osszefoglalo": "Óvodások és kisiskolások őszi témájú szinezési pályázaton vehetek részt.",
+    "evfolyam_min": 1,
+    "evfolyam_max": 3,
+    "hatarido": "2026-11-29",
+    "esemeny_datum": null,
+    "helyszin": null,
+    "koltseg": null,
+    "szervezo": "Gyermekjóléti Alapítvány, Országos Mécs László Irodalmi Társaság",
+    "link": "https://pafi.hu/p/nagy-oszi-szinezo-palyazat-ovodasoknak-es-kisiskolasoknak",
+    "id": "3cbbbc04f213",
+    "forras": "pafi.hu – Gyermek, ifjúság",
+    "elso_latva": "2026-09-22",
+    "utoljara_latva": "2026-09-22",
+    "statusz": "jovahagyva"
   }
 ]

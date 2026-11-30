@@ -1,42 +1,6 @@
 {
-  "frissitve": "2026-11-26T15:55:34+00:00",
+  "frissitve": "2026-11-30T17:37:09+00:00",
   "tetelek": [
-    {
-      "cim": "NAGY karácsonyi színező verseny óvodásoknak és kisiskolásoknak",
-      "kategoria": "kreativ_palyazat",
-      "osszefoglalo": "Óvodások és kisiskolások részt vehetnek egy karácsonyi szinezési versenyen.",
-      "evfolyam_min": 1,
-      "evfolyam_max": 3,
-      "hatarido": "2026-11-29",
-      "esemeny_datum": null,
-      "helyszin": null,
-      "koltseg": null,
-      "szervezo": "Gyermekjóléti Alapítvány, Országos Mécs László Irodalmi Társaság",
-      "link": "https://pafi.hu/p/nagy-karacsonyi-szinezo-verseny-ovodasoknak-es-kisiskolasoknak",
-      "id": "99608d1957b6",
-      "forras": "pafi.hu – Gyermek, ifjúság",
-      "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-09-22",
-      "statusz": "jovahagyva"
-    },
-    {
-      "cim": "Nagy őszi színező pályázat óvodásoknak és kisiskolásoknak",
-      "kategoria": "kreativ_palyazat",
-      "osszefoglalo": "Óvodások és kisiskolások őszi témájú szinezési pályázaton vehetek részt.",
-      "evfolyam_min": 1,
-      "evfolyam_max": 3,
-      "hatarido": "2026-11-29",
-      "esemeny_datum": null,
-      "helyszin": null,
-      "koltseg": null,
-      "szervezo": "Gyermekjóléti Alapítvány, Országos Mécs László Irodalmi Társaság",
-      "link": "https://pafi.hu/p/nagy-oszi-szinezo-palyazat-ovodasoknak-es-kisiskolasoknak",
-      "id": "3cbbbc04f213",
-      "forras": "pafi.hu – Gyermek, ifjúság",
-      "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-09-22",
-      "statusz": "jovahagyva"
-    },
     {
       "cim": "III. HASS, ALKOSS, GYARAPÍTS tanulmányi verseny",
       "kategoria": "verseny",
@@ -148,7 +112,7 @@
       "id": "7d6dffb92a33",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -166,7 +130,7 @@
       "id": "5de654a0b5b1",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -204,7 +168,7 @@
       "id": "36b32f4b6580",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -282,7 +246,7 @@
       "id": "152532a90c87",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -300,7 +264,7 @@
       "id": "fcc3e97b51bb",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -398,7 +362,7 @@
       "id": "0beeae9b5e9d",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -436,7 +400,7 @@
       "id": "2721ed72bda6",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -454,7 +418,7 @@
       "id": "b430c5d32714",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -494,7 +458,7 @@
       "forras": "FPSZ Pályaválasztás",
       "terulet": "Budapest",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -532,7 +496,7 @@
       "id": "d0e3c0392102",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -550,7 +514,7 @@
       "id": "334cfe06487b",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -568,7 +532,7 @@
       "id": "4b85fbdea3a7",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -606,7 +570,7 @@
       "id": "220321538964",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -644,7 +608,7 @@
       "id": "495e8d7b2b5a",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -662,7 +626,7 @@
       "id": "060f5788dcfb",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -682,7 +646,7 @@
       "forras": "FPSZ Pályaválasztás",
       "terulet": "Budapest",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -700,7 +664,7 @@
       "id": "068adad6922d",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -718,7 +682,7 @@
       "id": "b14c3b185e4a",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -736,7 +700,7 @@
       "id": "074f2a018f45",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -756,7 +720,7 @@
       "forras": "FPSZ Pályaválasztás",
       "terulet": "Budapest",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -774,7 +738,7 @@
       "id": "69a759e6c42d",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -792,7 +756,7 @@
       "id": "ecf3e9ff63bc",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
@@ -810,7 +774,7 @@
       "id": "5ba652799e4f",
       "forras": "palyazatok.org – Rajzpályázat gyerekeknek",
       "elso_latva": "2026-09-22",
-      "utoljara_latva": "2026-11-26",
+      "utoljara_latva": "2026-11-30",
       "statusz": "jovahagyva"
     },
     {
